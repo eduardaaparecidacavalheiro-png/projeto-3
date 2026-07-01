@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comercial - Mystique Parfum</title>
+    <style>
+        /* Configurações Gerais e Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+            /* Fundo com degradê suave combinando Roxo Escuro, Roxo Vibrante e Rosa */
+            background: linear-gradient(135deg, #2e0854 0%, #6a1b9a 50%, #ad1457 100%);
+            background-attachment: fixed;
+            color: #ffffff;
+            min-height: 100vh;
+        }
+
+        /* Cabeçalho */
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: rgba(46, 8, 84, 0.6);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        header h1 {
+            font-size: 28px;
+            letter-spacing: 6px;
+            text-transform: uppercase;
+            font-weight: 300;
+            color: #f48fb1; /* Rosa claro para contraste */
+        }
+
+        /* Seção Principal / Banner Comercial */
+        .hero-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+        }
+
+        /* Container da Imagem com efeito luminoso */
+        .banner-container {
+            width: 100%;
+            max-width: 900px;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5), 0 0 25px rgba(236, 64, 122, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .banner-container img {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        .hero-title {
+            font-size: 42px;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+            background: linear-gradient(to right, #ffffff, #f48fb1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            font-style: italic;
+            color: #e1bee7; /* Roxo bem claro */
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* Detalhes do Produto (Layout em duas colunas) */
+        .product-container {
+            max-width: 1000px;
+            margin: 0 auto padding 60px 20px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            padding: 40px 20px;
+        }
+
+        .product-image {
+            flex: 1;
+            min-width: 280px;
+            max-width: 380px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+            border: 2px solid #ec407a; /* Borda Rosa */
+        }
+
+        .product-image img {
+            width: 100%;
+            display: block;
+        }
+
+        .product-info {
+            flex: 1;
+            min-width: 300px;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .product-info h3 {
+            font-size: 32px;
+            color: #f48fb1;
+            margin-bottom: 20px;
+        }
+
+        .product-info p {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #e0e0e0;
+            margin-bottom: 20px;
+        }
+
+        .notes {
+            background: rgba(173, 20, 87, 0.3);
+            padding: 10px 15px;
+            border-left: 4px solid #f48fb1;
+            border-radius: 4px;
+            font-size: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* Botão de Ação Chamativo (CTA) */
+        .btn-buy {
+            display: inline-block;
+            background: linear-gradient(90deg, #ec407a, #ab47bc);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 2px;
+            border-radius: 50px;
+            box-shadow: 0 5px 15px rgba(236, 64, 122, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn-buy:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(236, 64, 122, 0.7);
+            background: linear-gradient(90deg, #ab47bc, #ec407a);
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: rgba(26, 4, 51, 0.9);
+            color: #b39ddb;
+            font-size: 14px;
+            margin-top: 80px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Maison Mystique</h1>
+    </header>
+
+    <section class="hero-section">
+        <div class="banner-container">
+            <img src="https://via.placeholder.com/1200x550/4a148c/ffffff?text=Campanha+Neon+-+Mystique+Parfum" alt="Campanha Comercial">
+        </div>
+        <h2 class="hero-title">Améthyste Nuit</h2>
+        <p class="hero-subtitle">Onde o mistério do roxo encontra a sedução do rosa.</p>
+    </section>
+
+    <section class="product-container">
+        <div class="product-image">
+            <img src="https://via.placeholder.com/400x550/ad1457/ffffff?text=Frasco+Améthyste" alt="Frasco do Perfume Améthyste">
+        </div>
+        <div class="product-info">
+            <h3>Sedução em Cada Borrifada</h3>
+            <p>Uma fragrância luxuosa desenvolvida para mentes magnéticas. Améthyste Nuit combina perfeitamente a doçura provocante das frutas cor-de-rosa com a profundidade enigmática das madeiras nobres e nuances roxas da orquídea negra.</p>
+            
+            <div class="notes">
+                <strong>Família Olfativa:</strong> Floral Frutal Gourmet <br>
+                <strong>Notas de Topo:</strong> Cereja Negra e Framboesa <br>
+                <strong>Notas de Coração:</strong> Orquídea Roxa e Íris <br>
+                <strong>Notas de Fundo:</strong> Baunilha de Madagascar e Âmbar
+            </div>
+
+            <a href="#" class="btn-buy">Experimente o Luxo</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Maison Mystique Luxo e Alta Perfumaria. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
